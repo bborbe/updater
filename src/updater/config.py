@@ -49,8 +49,8 @@ DIGEST_FLEET_REPOS: list[str] = [
 DIGEST_PARK_LIST_DIR: Path | None = Path.home() / "Documents/OpenClaw/plans"
 # Task directories scanned for human_review-flagged tasks (vault 24 Tasks/ + OpenClaw/tasks/).
 DIGEST_HUMAN_REVIEW_DIRS: list[Path] = [
-    Path.home() / "Documents/Obsidian/Personal/24 Tasks",
-    Path.home() / "Documents/Obsidian/OpenClaw/tasks",
+    Path.home() / "vaults/private-personal/25 Tasks",
+    Path.home() / "vaults/private-agent/tasks",
 ]
 
 # Weekly digest delivery configuration

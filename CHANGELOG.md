@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- fix: the weekly digest reads its task folders from `~/vaults`, where the vaults now live, and uses the renamed `25 Tasks` folder
+
 ## v0.26.7
 
 - fix: drop the indirect pins a pre-release dragged in, so a corrected module builds again

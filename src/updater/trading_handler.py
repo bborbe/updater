@@ -2,7 +2,7 @@
 
 Unlike the other infra-tier handlers, trading has no single version constant:
 its canonical mechanism (`make updategoversion` → `update-go-version.sh`, see
-`~/Documents/workspaces/scripts/update-go-version.sh`) walks every module and
+`~/code/scripts/update-go-version.sh`) walks every module and
 patches go.mod `go`/`toolchain` directives, Dockerfile `FROM golang:` images,
 and GitHub workflow `go-version:` pins to the latest Go release. This handler
 replicates exactly those sed patterns, driven by an explicit `--go-version`
