@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- docs: name the new code and vault folders in docs
+
 ## v0.26.8
 
 - fix: the weekly digest reads its task folders from `~/vaults`, where the vaults now live, and uses the renamed `25 Tasks` folder

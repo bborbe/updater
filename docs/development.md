@@ -71,8 +71,8 @@ Run from local directory using `uv --directory`:
 uv --directory /path/to/updater run update-deps /path/to/module --verbose
 
 # Example: Update skeleton module from local development copy
-uv --directory /Users/bborbe/Documents/workspaces/updater run update-deps \
-  /Users/bborbe/Documents/workspaces/sm-octopus/skeleton --verbose
+uv --directory $HOME/code/updater run update-deps \
+  $HOME/code/sm-octopus/skeleton --verbose
 ```
 
 Or use `uvx --reinstall` for development:

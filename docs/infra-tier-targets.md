@@ -23,7 +23,7 @@ These are the frozen targets for the infra-tier special-case handlers (spec
 The trading monorepo (`bborbe/trading`) has **no central Go version constant** —
 `Makefile.folder` never contained a `go X.Y.Z` line (confirmed via git history).
 The canonical mechanism is `make updategoversion`, which runs
-`update-go-version.sh` (in `~/Documents/workspaces/scripts/`) per module. That
+`update-go-version.sh` (in `$HOME/code/scripts/`) per module. That
 script bumps **all** of these to the latest Go release from go.dev (excluding
 `vendor/`):
 
